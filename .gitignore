@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.streamlit/secrets.toml
+# raw Kaggle download stays local; data/ holds the shareable sample
+playground-series-s6e9/

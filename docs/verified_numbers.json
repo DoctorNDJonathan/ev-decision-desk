@@ -1,0 +1,158 @@
+{
+  "rows": {
+    "train": 16000,
+    "validation": 4000,
+    "next_month": 4000
+  },
+  "buy_rate": {
+    "train": 0.1746,
+    "next_month": 0.1748
+  },
+  "elkan_threshold": 0.25,
+  "call_everyone_profit_next": -14448000,
+  "models": {
+    "baseline_clean": {
+      "val_auc": 0.5,
+      "next_auc": 0.5,
+      "val_acc_05": 0.8255,
+      "next_acc_05": 0.8253,
+      "next_profit_05": 0,
+      "best_threshold_val": 0.02,
+      "next_profit_best": 0,
+      "next_profit_elkan": 0,
+      "next_calls_elkan": 0
+    },
+    "logistic_clean": {
+      "val_auc": 0.937,
+      "next_auc": 0.9389,
+      "val_acc_05": 0.893,
+      "next_acc_05": 0.8925,
+      "next_profit_05": 14220000,
+      "best_threshold_val": 0.21,
+      "next_profit_best": 16824000,
+      "next_profit_elkan": 16716000,
+      "next_calls_elkan": 967
+    },
+    "tree_clean": {
+      "val_auc": 0.9219,
+      "next_auc": 0.9288,
+      "val_acc_05": 0.8932,
+      "next_acc_05": 0.8975,
+      "next_profit_05": 15444000,
+      "best_threshold_val": 0.32,
+      "next_profit_best": 15444000,
+      "next_profit_elkan": 15684000,
+      "next_calls_elkan": 781
+    },
+    "forest_clean": {
+      "val_auc": 0.9381,
+      "next_auc": 0.9432,
+      "val_acc_05": 0.8972,
+      "next_acc_05": 0.9002,
+      "next_profit_05": 14184000,
+      "best_threshold_val": 0.23,
+      "next_profit_best": 17016000,
+      "next_profit_elkan": 17220000,
+      "next_calls_elkan": 1013
+    },
+    "logistic_leak": {
+      "val_auc": 0.9966,
+      "next_auc": 0.9357,
+      "val_acc_05": 0.9812,
+      "next_acc_05": 0.8323,
+      "next_profit_05": 1080000,
+      "best_threshold_val": 0.24,
+      "next_profit_best": 5052000,
+      "next_profit_elkan": 4812000,
+      "next_calls_elkan": 159
+    },
+    "tree_leak": {
+      "val_auc": 0.9939,
+      "next_auc": 0.7274,
+      "val_acc_05": 0.9775,
+      "next_acc_05": 0.8253,
+      "next_profit_05": 0,
+      "best_threshold_val": 0.2,
+      "next_profit_best": 0,
+      "next_profit_elkan": 0,
+      "next_calls_elkan": 0
+    },
+    "forest_leak": {
+      "val_auc": 0.9962,
+      "next_auc": 0.9357,
+      "val_acc_05": 0.9785,
+      "next_acc_05": 0.8253,
+      "next_profit_05": 0,
+      "best_threshold_val": 0.28,
+      "next_profit_best": 2640000,
+      "next_profit_elkan": 5436000,
+      "next_calls_elkan": 175
+    },
+    "logistic_clean_mean": {
+      "val_auc": 0.937,
+      "next_auc": 0.939,
+      "val_acc_05": 0.893,
+      "next_acc_05": 0.893,
+      "next_profit_05": 14268000,
+      "best_threshold_val": 0.21,
+      "next_profit_best": 16812000,
+      "next_profit_elkan": 16740000,
+      "next_calls_elkan": 965
+    },
+    "logistic_clean_median_plus_flag": {
+      "val_auc": 0.946,
+      "next_auc": 0.9484,
+      "val_acc_05": 0.9005,
+      "next_acc_05": 0.9018,
+      "next_profit_05": 15096000,
+      "best_threshold_val": 0.19,
+      "next_profit_best": 17676000,
+      "next_profit_elkan": 17664000,
+      "next_calls_elkan": 924
+    },
+    "tree_clean_depth2": {
+      "val_auc": 0.8413,
+      "next_auc": 0.8457,
+      "val_acc_05": 0.8792,
+      "next_acc_05": 0.8755,
+      "next_profit_05": 11748000,
+      "best_threshold_val": 0.26,
+      "next_profit_best": 11748000,
+      "next_profit_elkan": 12144000,
+      "next_calls_elkan": 1328
+    },
+    "tree_clean_depth3": {
+      "val_auc": 0.9067,
+      "next_auc": 0.909,
+      "val_acc_05": 0.8792,
+      "next_acc_05": 0.8755,
+      "next_profit_05": 11748000,
+      "best_threshold_val": 0.12,
+      "next_profit_best": 15708000,
+      "next_profit_elkan": 15708000,
+      "next_calls_elkan": 1031
+    },
+    "tree_clean_depth6": {
+      "val_auc": 0.936,
+      "next_auc": 0.9406,
+      "val_acc_05": 0.8945,
+      "next_acc_05": 0.8992,
+      "next_profit_05": 14784000,
+      "best_threshold_val": 0.23,
+      "next_profit_best": 17412000,
+      "next_profit_elkan": 17436000,
+      "next_calls_elkan": 955
+    },
+    "tree_clean_depth10": {
+      "val_auc": 0.9312,
+      "next_auc": 0.9337,
+      "val_acc_05": 0.8948,
+      "next_acc_05": 0.8958,
+      "next_profit_05": 14784000,
+      "best_threshold_val": 0.25,
+      "next_profit_best": 17484000,
+      "next_profit_elkan": 17484000,
+      "next_calls_elkan": 991
+    }
+  }
+}
