@@ -1,0 +1,11 @@
+# Colours from the "Nikhil D Jonathan" design system
+[theme]
+base = "light"
+primaryColor = "#B5562F"            # terracotta-500 (accent)
+backgroundColor = "#F8F3EA"         # earth-50 (page)
+secondaryBackgroundColor = "#F0E7D8" # earth-100 (sunken, sidebar)
+textColor = "#221B15"               # earth-900 (ink)
+font = "sans serif"
+
+[client]
+toolbarMode = "viewer"

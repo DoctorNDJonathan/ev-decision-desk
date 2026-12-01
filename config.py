@@ -22,3 +22,4 @@ NEXT_SHARE = 0.20
 MARGIN_PER_SALE = 48_000    # INR dealer margin per EV sold (assumption)
 COST_PER_CALL = 12_000      # INR per lead: home test drive + voucher (assumption)
 # No hard call budget: a top-k cap hides the leakage damage (see docs/verified_numbers.md).
+INSTRUCTOR_CODE = "bana2026"   # hides trap notes from students, not a security control

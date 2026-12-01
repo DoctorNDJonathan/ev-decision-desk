@@ -28,7 +28,9 @@ def r4_model(kind, depth=4):
 
 
 def r5_threshold(chosen, best_val):
-    gap = abs(chosen - best_val)
+    """Full marks near the validation profit peak OR near Elkan's cost / margin rule: both are defensible."""
+    from engine.business import elkan_threshold
+    gap = min(abs(chosen - best_val), abs(chosen - elkan_threshold()))
     return 2 if gap <= 0.05 else (1 if gap <= 0.10 else 0)
 
 

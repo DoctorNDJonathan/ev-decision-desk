@@ -70,7 +70,7 @@ from sklearn.metrics import accuracy_score, roc_auc_score
 
 prep = make_column_transformer(
     (make_pipeline(SimpleImputer(**impute), StandardScaler()), make_column_selector(dtype_include="number")),
-    (OneHotEncoder(handle_unknown="ignore"), make_column_selector(dtype_include="object")))
+    (OneHotEncoder(handle_unknown="ignore"), make_column_selector(dtype_exclude="number")))
 model = make_pipeline(prep, {est}).fit(X_train, y_train)
 p_valid = model.predict_proba(X_valid)[:, 1]
 print("accuracy at 0.5:", round(accuracy_score(y_valid, p_valid >= 0.5), 3))

@@ -20,7 +20,7 @@ def build_model(kind, depth=4, missing="median"):
     numeric = make_pipeline(SimpleImputer(**MISSING_OPTIONS[missing]), StandardScaler())
     prep = make_column_transformer(
         (numeric, make_column_selector(dtype_include="number")),
-        (OneHotEncoder(handle_unknown="ignore"), make_column_selector(dtype_include="object")),
+        (OneHotEncoder(handle_unknown="ignore"), make_column_selector(dtype_exclude="number")),  # text columns (object or pandas 3 "str")
     )
     est = {
         "baseline": DummyClassifier(strategy="most_frequent"),
