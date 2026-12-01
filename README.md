@@ -53,6 +53,9 @@ instructor-planted for teaching: `Followup_Calls_Logged` (leakage) and blanks in
 Designed, coded and tested with Claude (Anthropic) under the author's direction; see
 [`docs/prompt_log.md`](docs/prompt_log.md) for prompts, models and refinements.
 
+## Link to the deployed application
+https://ev-decision-desk-busvfdtvo37dv2okyd9zjm.streamlit.app/
+
 ## References
 - Elkan, C. (2001). The foundations of cost-sensitive learning. *IJCAI-01*, 973–977.
 - Kaufman, S., Rosset, S., Perlich, C. & Stitelman, O. (2012). Leakage in data mining. *ACM TKDD*, 6(4).
